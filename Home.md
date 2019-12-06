@@ -1,1 +1,1 @@
-Welcome to the discovery wiki!
+# What Is Eureka?
